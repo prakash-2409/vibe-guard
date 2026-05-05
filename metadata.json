@@ -1,0 +1,6 @@
+{
+  "name": "VibeGuard AI",
+  "description": "Deep forensics for websites to detect AI-generated 'vibe code'. Analyze origin, quality, and technical statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
